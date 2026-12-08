@@ -31,6 +31,7 @@ class DbAdminController extends AbstractController
             'di' => $jaxon->di(),
             'ui' => AdminUiBuilder::class,
             'package' => DbAdminPackage::class,
+            'queryEditor' => $jaxon->di()->g(DbAdminPackage::class)->editor(),
         ]);
     }
 
@@ -49,6 +50,7 @@ class DbAdminController extends AbstractController
             'di' => $jaxon->di(),
             'ui' => AuditUiBuilder::class,
             'package' => DbAuditPackage::class,
+            'queryEditor' => '',
         ]);
     }
 

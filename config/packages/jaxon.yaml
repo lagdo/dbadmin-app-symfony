@@ -8,17 +8,15 @@ parameters:
             assets:
                 export: true
                 minify: true
-                uri: /jaxon/app-0.15.0
-                dir: '%kernel.project_dir%/public/jaxon/app-0.15.0'
-                # file' => '',
+                uri: /dbadmin/app
+                dir: '%kernel.project_dir%/public/dbadmin/app'
+                # file: dbadmin-0.16.0
                 include:
                     dialog_code: false
             dialogs:
                 # The dialogs libraries are defined in the dbadmin/services/template.php file.
                 lib:
                     use: [bootstrap5, bulma, sweetalert, cute, notyf]
-            storage:
-                stores:
             upload:
                 enabled: false
 

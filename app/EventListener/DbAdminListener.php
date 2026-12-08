@@ -70,13 +70,13 @@ class DbAdminListener
             case 'dbadmin_export':
             case 'dbadmin_import':
                 // Register the DbAdmin package.
-                DbAdminPackage::register($configDir, '/jaxon');
+                DbAdminPackage::register($configDir, '/jaxon', 'dbadmin-0.16.0');
                 $this->setTemplateNamespace();
                 break;
             case 'dbaudit_page':
             case 'dbaudit_ajax':
                 // Register the DbAudit package.
-                DbAuditPackage::register($configDir, '/audit/jaxon');
+                DbAuditPackage::register($configDir, '/audit/jaxon', 'dbaudit-0.16.0');
                 $this->setTemplateNamespace();
                 break;
             case 'app_login':

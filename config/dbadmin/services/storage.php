@@ -73,4 +73,9 @@ return [
             return [];
         }
     },
+
+    /*
+     * Jaxon storage drivers.
+     */
+    'drivers' => [],
 ];

@@ -1,16 +1,7 @@
 {% extends "sb-admin/layout.html.twig" %}
 
-{% block css %}
-{{ jxnCss()|raw }}
-{% endblock %}
-
-{% block js %}
-{{ jxnJs()|raw }}
-
-{{ jxnScript()|raw }}
-<script type='text/javascript'>
-  {{ jxnPackage(package, 'ready')|raw }};
-</script>
+{% block pageTitle %}
+{{ 'Audit'|trans }}
 {% endblock %}
 
 {% block pageContent %}
