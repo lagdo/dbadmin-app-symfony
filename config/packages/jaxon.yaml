@@ -18,7 +18,7 @@ parameters:
                 lib:
                     use: [bootstrap5, bulma, sweetalert, cute, notyf]
             upload:
-                enabled: false
+                enabled: true
 
         lib:
             core:
